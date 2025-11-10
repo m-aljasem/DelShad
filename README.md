@@ -189,7 +189,7 @@ Our internationalization approach ensures that language barriers do not prevent 
 
 ### Reporting Issues
 
-We welcome feedback, bug reports, and feature requests! Please use our [GitHub Issues](https://github.com/your-username/delshad-frontend/issues) page to:
+We welcome feedback, bug reports, and feature requests! Please use our [GitHub Issues](https://github.com/m-aljasem/DelShad/issues) page to:
 
 - 🐛 **Report bugs** - Help us identify and fix issues
 - 💡 **Suggest features** - Share ideas for improving the platform
